@@ -1,3 +1,5 @@
+
+
 # php-blockchain
 
 [![](https://img.shields.io/badge/language-php-green)](https://www.php.net/)
@@ -35,7 +37,7 @@ composer install
 
 获取所有命令及用法
 ```shell script
-php blockchain 
+php application
 ```
 
 ## 参考资料
